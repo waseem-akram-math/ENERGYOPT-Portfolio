@@ -1,0 +1,10 @@
+APPLICATION_NOTES.md
+__pycache__/
+*.pyc
+.venv/
+.env
+market_oracle.csv
+market_benchmark.png
+market_dashboard.html
+market_metrics.json
+market_report.pdf
